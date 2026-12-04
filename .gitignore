@@ -1,0 +1,21 @@
+# Variables y secretos locales
+.env
+
+# Dependencias instaladas con Composer
+/vendor/
+
+# Archivos temporales y logs
+/writable/cache/*
+!/writable/cache/.gitkeep
+/writable/logs/*
+!/writable/logs/.gitkeep
+/writable/session/*
+!/writable/session/.gitkeep
+/writable/uploads/*
+!/writable/uploads/.gitkeep
+
+# Archivos del sistema operativo y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
